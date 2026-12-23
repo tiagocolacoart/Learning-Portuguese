@@ -2,12 +2,12 @@
    ep, mp: objetivo e missão em português. t, trap, som, cul: título e notas em inglês, para o aluno.
    T: tradução das falas da outra pessoa na encenação. */
 const TR=[
-{ep:'Cumprimentar, agradecer e pedir que continuem a falar português',mp:'Dizer «bom dia» ou «boa tarde» a cinco pessoas esta semana: um vizinho, uma caixa, um empregado de mesa, quem for.',
+{ep:'Cumprimentar, agradecer e pedir que continuem a falar português',mp:'Dizer «bom dia» ou «boa tarde» a cinco pessoas esta semana: um vizinho, a pessoa da caixa, um empregado de mesa, quem for.',
 t:'First words',trap:'You will want to pronounce every vowel. In Portugal half of them vanish: “desculpe” sounds like “dshkulp”. Listen first, and look at the spelling after.',
 som:'The “ão” in não. Say “now” through your nose, and never let your tongue touch for the “n”. Pinch your nose while you say it: if you feel a buzz, you’ve got it.',
 cul:'Walking into a café or a shop without a “bom dia” comes across as rude. Back home a greeting is optional. Here it’s how you open the conversation.',
 T:['Good morning!','So, how are you? Would you like anything?','','Sure! Would… you… like… anything?']},
-{ep:'Pedir o café que realmente quer',mp:'Pedir um café só em português. Se mudarem para inglês, responder em português à mesma.',
+{ep:'Pedir o café que realmente quer',mp:'Pedir um café só em português. Se mudarem para inglês, responder em português na mesma.',
 t:'A coffee, please',trap:'“Eu quero” is the literal “I want”, and it sounds blunt. Use “queria” (“I’d like”) every time. Learn it as one block and don’t worry about the grammar.',
 som:'Just the rhythm today: queria has one strong beat, k’-REE-uh. The first “e” almost disappears.',
 cul:'“Um café” is a small espresso. If you want something closer to a mug of coffee, ask for an “abatanado”. In Lisbon you’ll also hear “bica” for an espresso.',
@@ -49,7 +49,7 @@ cul:'Bread, olives and cheese that arrive without you ordering them are the “c
 T:['Good afternoon! How many are you?','Come with me. Have you decided?','We have seafood rice and bitoque.','It’s a steak with an egg, fries and rice.','And to drink?']},
 {ep:'Perguntar o caminho e perceber a resposta',mp:'Perguntar o caminho para um sítio que já conhece. Como sabe a resposta, é só ouvir.',
 t:'Getting around',trap:'“Direita” is right, but “sempre a direito” is straight ahead. Say “sempre em frente” yourself, and be ready to hear the other one.',
-som:'An “e” before an “s” at the start of a word almost disappears: estação, esquerda, escola. It sounds like “shtuh-SOWⁿ”.',
+som:'An “e” before an “s” at the start of a word almost disappears: estação, esquerda, escola. So estação sounds like “shtuh-SOWⁿ”.',
 cul:'“É já ali” (“it’s right there”) can mean five minutes or half an hour. Follow up with “Quantos minutos a pé?” (“How many minutes on foot?”). And a bus is “autocarro”, not “ônibus”.',
 T:['The station? It’s straight ahead, then turn left.','Straight ahead… and then left.','No, it’s right over there!','You can, sure. Ten minutes.']},
 {ep:'Convidar, aceitar, recusar com jeito e marcar hora',mp:'Convidar alguém para um café em português, por mensagem ou pessoalmente. Combinar dia e hora.',
@@ -57,7 +57,7 @@ t:'Making plans',trap:'This is the first lesson with “tu”, the form for frie
 som:'Open and closed vowels change the meaning: avó (grandma, uh-VAW) and avô (grandpa, uh-VOH).',
 cul:'“Depois combinamos” and “aparece lá em casa” are friendly, but not always real invitations. It’s real when there’s a day and a time.',
 T:['All good! And you?','Good idea! When?','I can’t tomorrow. Does Saturday suit you?','At four in the afternoon?']},
-{ep:'Resolver-se na farmácia, num engano ou numa emergência',mp:'Guardar o 112 no telemóvel. Depois passar uma manhã de sábado em português: café, um recado, uma conversa.',
+{ep:'Desenrascar-se na farmácia, num engano ou numa emergência',mp:'Guardar o 112 no telemóvel. Depois passar uma manhã de sábado em português: café, um recado, uma conversa.',
 t:'When things go wrong',trap:'“Dói-me a cabeça” works backwards from English: literally, “the head hurts me”. Learn “dói-me” as a block, then point. That covers most situations.',
 som:'The “ói” in dói is the “oy” in boy, with your mouth more open.',
 cul:'The emergency number is 112, not 911. For minor complaints, try a pharmacy first: look for the green cross. There is always one on duty at night.',

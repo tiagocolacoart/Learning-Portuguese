@@ -1,6 +1,6 @@
 /* Mude o número sempre que alterar ficheiros, para os telemóveis limparem a cópia antiga. */
-const V='balcao-4';
-const BASE=['./','index.html','estilo.css','aulas.js','idioma.js','voz-indice.js','app.js','manifest.webmanifest','fontes/rethink-sans-latin-wght-normal.woff2','fontes/rethink-sans-latin-ext-wght-normal.woff2','icones/icone-192.png'];
+const V='balcao-5';
+const BASE=['./','index.html','estilo.css','aulas.js','idioma.js','cena.js','voz-indice.js','app.js','manifest.webmanifest','fontes/rethink-sans-latin-wght-normal.woff2','fontes/rethink-sans-latin-ext-wght-normal.woff2','icones/icone-192.png'];
 const VOZ=Array.from({length:13},(_,i)=>`voz/${i+1}.mp3`);
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(BASE.map(u=>new Request(u,{cache:'reload'})))))});
 self.addEventListener('activate',e=>e.waitUntil((async()=>{

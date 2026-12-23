@@ -1,4 +1,4 @@
-# Português ao balcão
+# Learning Portuguese
 
 App para ajudar alguém a ensinar português de Portugal a americanos, a partir do zero. O objetivo é prático: ir ao café, fazer compras e conversar um pouco.
 
@@ -35,6 +35,7 @@ Depois abra http://localhost:8000. Abrir o `index.html` com duplo clique mostra 
 | `aulas.js` | Conteúdo das aulas |
 | `idioma.js` | Traduções das aulas e lista de modos de dizer (`LIT`) |
 | `app.js` | Funcionamento da app |
+| `cena.js` | Ilustração do café e do pastel de nata |
 | `estilo.css` | Aspeto |
 | `voz/`, `voz-indice.js` | Gravações e onde está cada frase |
 | `sw.js` | Uso sem internet. A cada alteração, mude o número em `V` e os `?v=` do `index.html` |
