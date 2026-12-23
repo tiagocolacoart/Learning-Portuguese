@@ -52,3 +52,4 @@ main{padding-bottom:64px}
 button.pt{border:0;background:none;padding:0;text-align:left}button.pt:hover{color:var(--link);text-decoration:underline}
 @media(max-width:600px){header .w{gap:8px 10px}header strong{font-size:18px}.mk{flex-wrap:wrap}}
 .lit{font-size:14px;margin-top:4px}.lit b{display:inline-block;border-radius:6px;padding:1px 8px;margin-right:4px;border:1.5px solid var(--line);font-weight:600}.lit.x b{background:var(--nata);border-color:var(--nata);color:#16203f}.card .lit{font-size:16px}.card .lit:not(.x) b{border-color:#fff}
+.dl div.A{padding:12px 15px;min-height:0}.turn{margin-top:18px;padding:20px;border-radius:16px;background:var(--pane);display:grid;gap:12px}.turn .cue{font-size:22px;font-weight:700;line-height:1.25}.ans{display:flex;gap:12px;align-items:center;font-size:19px}.mic{flex:1;min-height:60px;font-size:18px}.b.mic[aria-pressed=true]{background:var(--blue);border-color:var(--blue)}#tlive:empty{display:none}

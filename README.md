@@ -3,7 +3,7 @@
 App para ajudar alguém a ensinar português de Portugal a americanos, a partir do zero. O objetivo é prático: ir ao café, fazer compras e conversar um pouco.
 
 - **Aulas:** 12 guiões de 60 minutos, com frases para dizer, frases para reconhecer, encenação e missão da semana.
-- **Praticar:** cartões, escuta e preços de ouvido.
+- **Praticar:** conversa falada com a app, cartões, escuta e preços de ouvido.
 - **Alunos:** progresso, frases a insistir, notas e cópia de segurança.
 
 É um site estático, sem instalação de dependências nem servidor. Instala-se no telemóvel e funciona sem internet depois da primeira visita.
@@ -37,8 +37,12 @@ Depois abra http://localhost:8000. Abrir o `index.html` com duplo clique mostra 
 | `app.js` | Funcionamento da app |
 | `estilo.css` | Aspeto |
 | `voz/`, `voz-indice.js` | Gravações e onde está cada frase |
-| `sw.js` | Uso sem internet. Mude o número em `V` a cada alteração |
+| `sw.js` | Uso sem internet. A cada alteração, mude o número em `V` e os `?v=` do `index.html` |
 | `ferramentas/juntar-voz.py` | Troca as gravações por outras |
+
+## Conversa falada
+
+Usa o reconhecimento de voz do navegador (Chrome, Edge ou Safari) e precisa de internet. O som pode ser enviado ao fabricante do navegador. Onde não houver microfone, o aluno escreve. As conversas seguem o guião de cada aula: não é uma IA de conversa livre.
 
 ## Dados dos alunos
 
