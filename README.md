@@ -33,7 +33,7 @@ Depois abra http://localhost:8000. Abrir o `index.html` com duplo clique mostra 
 | Ficheiro | Para quê |
 |---|---|
 | `aulas.js` | Conteúdo das aulas |
-| `idioma.js` | Traduções das aulas |
+| `idioma.js` | Traduções das aulas e lista de modos de dizer (`LIT`) |
 | `app.js` | Funcionamento da app |
 | `estilo.css` | Aspeto |
 | `voz/`, `voz-indice.js` | Gravações e onde está cada frase |

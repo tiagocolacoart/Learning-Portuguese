@@ -62,3 +62,83 @@ t:'When things go wrong',trap:'“Dói-me a cabeça” works backwards from Engl
 som:'The “ói” in dói is the “oy” in boy, with your mouth more open.',
 cul:'The emergency number is 112, not 911. For minor complaints, try a pharmacy first: look for the green cross. There is always one on duty at night.',
 T:['Good afternoon. What’s the matter?','Do you have a fever?','Are you allergic to anything?','Sure. Are you taking any medication?','Of course. Here you are.']}];
+
+/* Modos de dizer: frase | o que diz à letra. Frases fora desta lista traduzem-se palavra a palavra.
+   Um «=» no início marca uma nota em vez de tradução à letra: = português = inglês. */
+const LIT=Object.fromEntries(`Olá, bom dia.|Hello, good day.
+Se faz favor.|If you do a favor.
+Obrigado. / Obrigada.|Obliged.
+Estou a aprender português.|I am at to-learn Portuguese.
+Bom dia, diga.|Good day, say.
+De nada.|Of nothing.
+Até logo.|Until later.
+Queria um café, se faz favor.|I wanted a coffee, if you do a favor.
+Um abatanado.|=É o nome da bebida, não se traduz.=It’s the name of the drink. There is no English word for it.
+Uma meia de leite.|A half of milk.
+Um galão.|=É o nome da bebida. A palavra também quer dizer «gallon».=It’s the name of the drink. The word also means “gallon”.
+Para levar.|For to-take.
+É só isso.|It is only that.
+Mais alguma coisa?|More some thing?
+É para tomar aqui?|Is it for to-take here?
+São três euros e cinquenta.|They are three euros and fifty.
+São doze e noventa.|They are twelve and ninety.
+Não tem mais pequeno?|Don’t you have more small?
+Queria um pastel de nata.|I wanted a pastry of cream.
+Uma tosta mista.|A mixed toast.
+Um sumo de laranja natural.|A natural juice of orange.
+Queria este, se faz favor.|I wanted this one, if you do a favor.
+A conta, se faz favor.|The bill, if you do a favor.
+Onde é a casa de banho?|Where is the house of bath?
+Vai pagar em dinheiro?|Are you going to pay in money?
+Só aceitamos dinheiro.|We only accept money.
+Estou só a ver, obrigado.|I am only at to-see, obliged.
+Um saco, se faz favor.|A bag, if you do a favor.
+Sem contribuinte.|Without taxpayer.
+O talão, se faz favor.|The receipt, if you do a favor.
+Quer contribuinte?|Do you want taxpayer?
+Queria meio quilo de tomates.|I wanted half kilo of tomatoes.
+Fatiado, se faz favor.|Sliced, if you do a favor.
+Quatro pães.|Four breads.
+Um bocadinho mais.|A little mouthful more.
+Um bocadinho menos.|A little mouthful less.
+Quem está a seguir?|Who is at to-follow?
+Pode ser?|Can it be?
+Chamo-me Mike.|I call myself Mike.
+Moro aqui há três meses.|I live here there-are three months.
+Gosto muito de Portugal.|I like much of Portugal.
+Muito prazer.|Much pleasure.
+Como se chama?|How do you call yourself?
+Está a gostar?|Are you at to-like?
+O que é que faz?|What is it that you do?
+Tudo bem?|All well?
+Tudo, e consigo?|All, and with you?
+Tudo, e contigo?|All, and with you?
+Está muito calor hoje.|It is much heat today.
+Pois é.|So it is.
+A sério?|At serious?
+Que giro!|What cute!
+Bom fim de semana!|Good end of week!
+Então, como é que vai isso?|So, how is it that that goes?
+Vai-se andando.|One goes walking.
+Igualmente.|Equally.
+Uma mesa para dois, se faz favor.|A table for two, if you do a favor.
+Qual é o prato do dia?|Which is the plate of the day?
+O que é que recomenda?|What is it that you recommend?
+Uma garrafa de água sem gás.|A bottle of water without gas.
+Já escolheram?|Already you chose?
+Fresca ou natural?|Fresh or natural?
+Como é que vou para a estação?|How is it that I go to the station?
+Dá para ir a pé?|Does it give for to-go on foot?
+Ida e volta.|Going and return.
+Sempre em frente.|Always in front.
+É já ali.|It is already there.
+Queres ir tomar um café?|Do you want to go take a coffee?
+Quando é que podes?|When is it that you can?
+Está combinado!|It is arranged!
+Fica para a próxima.|It stays for the next one.
+Dá-te jeito no sábado?|Does it give you handiness on Saturday?
+Depois combinamos.|After, we arrange.
+Aparece lá em casa!|Appear there at home!
+Dói-me a cabeça.|The head hurts me.
+Queria trocar isto.|I wanted to exchange this.
+O que se passa?|What passes itself?`.split('\n').map(x=>x.split('|')));
